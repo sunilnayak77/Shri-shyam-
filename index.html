@@ -88,9 +88,9 @@
     document.getElementById('year').textContent=new Date().getFullYear();
     document.getElementById('bookingForm').addEventListener('submit',function(e){
       e.preventDefault();
-      const BUSINESS_WHATSAPP='91XXXXXXXXXX'; // Replace with your business WhatsApp number
+      const BUSINESS_WHATSAPP='918824088330'; // Replace with your business WhatsApp number
       const message=`Taxi Booking Enquiry%0AName: ${encodeURIComponent(document.getElementById('name').value)}%0APhone: ${encodeURIComponent(document.getElementById('phone').value)}%0APickup: ${encodeURIComponent(document.getElementById('pickup').value)}%0ADestination: ${encodeURIComponent(document.getElementById('destination').value)}%0ADate: ${encodeURIComponent(document.getElementById('date').value)}%0ACar: ${encodeURIComponent(document.getElementById('car').value)}%0ATrip: ${encodeURIComponent(document.getElementById('trip').value)}%0ADetails: ${encodeURIComponent(document.getElementById('details').value)}`;
-      if(BUSINESS_WHATSAPP==='91XXXXXXXXXX'){alert('Website setup needed: replace 918824088330 
+      if(BUSINESS_WHATSAPP==='918824088330'){alert('Website setup needed: replace 918824088330 
                                                    in the code with your WhatsApp number, then bookings will open in WhatsApp.');return;}
       window.open(`https://wa.me/${BUSINESS_WHATSAPP}?text=${message}`,'_blank');
     });
